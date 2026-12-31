@@ -1,5 +1,6 @@
 <template>
   <div>
+    <h1>Vue Diagram Builder</h1>
     <ejs-contextmenu id="arrangeContextMenu" :animationSettings="dialogAnimationSettings"
       :items="dropDownDataSources.menuItems[3].items" @onOpen="arrangeContextMenuOpen" cssClass="arrangeMenu"
       @select="contextMenuClick" :beforeClose="arrangeMenuBeforeClose">
